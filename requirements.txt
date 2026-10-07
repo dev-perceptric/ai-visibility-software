@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+requests
+beautifulsoup4
+anthropic
+openai
+google-genai
